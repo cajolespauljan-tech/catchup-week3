@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Service Inquiry</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+<header>
+    <h1>Service Inquiry Form</h1>
+    <nav>
+        <a href="index.html">Home</a>
+    </nav>
+</header>
+
+<main>
+
+    <!-- Optimized WebP Logo -->
+    <img src="PaulSVG.jpg" alt="PaulSVG" width="150">
+
+    <form action="#" method="post">
+
+        <label for="fullname">Full Name:</label><br>
+        <input type="text" id="fullname" name="fullname"
+               required
+               pattern="[A-Za-z\s]{3,50}"
+               title="Name must contain 3-50 letters only"><br><br>
+
+        <label for="email">Email Address:</label><br>
+        <input type="email" id="email" name="email"
+               required><br><br>
+
+        <label for="phone">Phone Number:</label><br>
+        <input type="tel" id="phone" name="phone"
+               required
+               pattern="[0-9]{11}"
+               title="Enter exactly 11 digits"><br><br>
+
+        <label for="date">Preferred Service Date:</label><br>
+        <input type="date" id="date" name="date"
+               required><br><br>
+
+        <label for="details">Service Details:</label><br>
+        <textarea id="details" name="details"
+                  required
+                  minlength="10"
+                  placeholder="Describe your service request"></textarea><br><br>
+
+        <button type="submit">Submit Inquiry</button>
+
+    </form>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 My Service Company</p>
+</footer>
+
+</body>
+</html>
